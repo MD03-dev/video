@@ -1,0 +1,13 @@
+{
+  "name": "top5-bugs-hyperframes",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Vertical 60fps HyperFrames motion-graphics project",
+  "scripts": {
+    "lint:video": "hyperframes lint",
+    "render": "hyperframes render --fps 60 --quality high --output renders/top5-bugs.mp4"
+  },
+  "devDependencies": {
+    "hyperframes": "latest"
+  }
+}
